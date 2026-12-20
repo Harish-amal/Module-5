@@ -31,6 +31,7 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
+```
 class Details:
     def getName(self):
         self.name = input("Enter name: ")
@@ -76,6 +77,7 @@ e.display()
 p = Patient()
 p.getPatientDetails()
 p.display()
+```
 ## Sample Output
 <img width="1762" height="987" alt="image" src="https://github.com/user-attachments/assets/ddf338b0-e7b7-4689-addb-d2966c178fcf" />
 
